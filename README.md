@@ -19,7 +19,7 @@ The project focuses on the relationship between visual presentation, product dis
 - Demonstration checkout interaction
 - Newsletter sign-up interface
 
-## Project focus
+## Project Focus
 
 The concept explores several areas of digital project development:
 
@@ -29,7 +29,7 @@ The concept explores several areas of digital project development:
 - Responsive design
 - Digital brand experience
 
-## Built with
+## Built With
 
 - HTML
 - CSS
@@ -43,5 +43,5 @@ Product imagery is sourced externally.
 
 ---
 
-**Project type:** Independent concept project  
+**Project Type:** Independent concept project  
 **Focus:** Digital experience, e-commerce and creative execution
